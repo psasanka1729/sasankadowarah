@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ideas that didn't work | Sasanka Dowarah</title>
+
+    <style>
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        /* Banner */
+        .banner {
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Page */
+        .page {
+            width: 100%;
+            padding: 40px 5vw 80px 5vw;
+        }
+
+        .content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Title */
+        h1 {
+            text-align: center;
+            font-size: 3.5rem;
+            margin: 0 0 25px 0;
+            font-weight: bold;
+        }
+
+        /* Navigation */
+        .navbar {
+            width: 100%;
+            background-color: #d1b47b;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 11px 20px;
+            margin-bottom: 50px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #000000;
+            font-size: 1.15rem;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        /* Introduction */
+        .intro {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 50px;
+        }
+
+        /* Individual project */
+        .project {
+            margin-bottom: 50px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid #000000;
+        }
+
+        .project h2 {
+            font-size: 1.6rem;
+            margin-top: 0;
+            margin-bottom: 22px;
+        }
+
+        .project h3 {
+            font-size: 1.15rem;
+            margin-top: 24px;
+            margin-bottom: 7px;
+        }
+
+        .project p {
+            font-size: 1.15rem;
+            line-height: 1.6;
+            margin-top: 0;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* Bottom navigation */
+        .back-links {
+            margin-top: 50px;
+        }
+
+        .back-links a {
+            color: #000000;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-decoration: none;
+            margin-right: 30px;
+        }
+
+        .back-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .banner img {
+                height: 180px;
+                object-fit: cover;
+                object-position: center;
+            }
+
+            .page {
+                padding: 30px 20px 60px 20px;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .navbar {
+                flex-direction: column;
+                gap: 12px;
+                padding: 15px;
+            }
+
+            .project p {
+                font-size: 1.05rem;
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Banner -->
+    <header class="banner">
+        <img src="assets/school_of_athens_banner.jpg"
+             alt="Architectural detail from Raphael's The School of Athens">
+    </header>
+
+    <div class="page">
+
+        <h1>Ideas that didn't work</h1>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#research">Research interests</a>
+            <a href="index.html#publications">Publications and preprints</a>
+            <a href="index.html#contact">Contact</a>
+            <a href="others.html">Others</a>
+        </nav>
+
+        <main class="content">
+
+            <p class="intro">
+                Not every research idea becomes a successful project or a publication.
+                This page contains some ideas that I explored seriously but eventually
+                abandoned. I include them because understanding why an idea does not work
+                can sometimes be as useful as understanding why one does.
+            </p>
+
+            <!-- =====================================================
+                 PROJECT 1
+                 ===================================================== -->
+
+            <article class="project">
+
+                <h2>Project title</h2>
+
+                <h3>The idea</h3>
+                <p>
+                    Describe the original research question or idea here. What were
+                    you trying to understand, calculate, explain, or construct?
+                </p>
+
+                <h3>Why I thought it might work</h3>
+                <p>
+                    Describe the physical intuition, analogy, preliminary calculation,
+                    numerical observation, or theoretical argument that made the idea
+                    seem plausible.
+                </p>
+
+                <h3>What I tried</h3>
+                <p>
+                    Describe the analytical calculation, numerical simulation,
+                    approximation, model, or other approach that you used to investigate
+                    the idea.
+                </p>
+
+                <h3>Why it didn't work</h3>
+                <p>
+                    Explain the specific obstruction or result that caused you to abandon
+                    the project. For example, the effect may have disappeared with
+                    increasing system size, an approximation may have broken down, or the
+                    proposed mechanism may simply not have occurred.
+                </p>
+
+                <h3>What I learned</h3>
+                <p>
+                    Describe what remained useful from the attempt. This might include
+                    a new physical intuition, a numerical technique, a connection to
+                    another problem, or an observation that motivated a different project.
+                </p>
+
+            </article>
+
+
+            <!-- =====================================================
+                 PROJECT 2
+                 ===================================================== -->
+
+            <article class="project">
+
+                <h2>Another project title</h2>
+
+                <h3>The idea</h3>
+                <p>
+                    Describe the idea here.
+                </p>
+
+                <h3>Why I thought it might work</h3>
+                <p>
+                    Describe the motivation here.
+                </p>
+
+                <h3>What I tried</h3>
+                <p>
+                    Describe what you tried here.
+                </p>
+
+                <h3>Why it didn't work</h3>
+                <p>
+                    Describe why the approach ultimately did not work.
+                </p>
+
+                <h3>What I learned</h3>
+                <p>
+                    Describe what you learned from the project.
+                </p>
+
+            </article>
+
+
+            <!-- =====================================================
+                 ADD MORE PROJECTS BELOW
+                 ===================================================== -->
+
+            <!--
+
+            To add another project, copy this entire block:
+
+            <article class="project">
+
+                <h2>Project title</h2>
+
+                <h3>The idea</h3>
+                <p>
+                    Description.
+                </p>
+
+                <h3>Why I thought it might work</h3>
+                <p>
+                    Description.
+                </p>
+
+                <h3>What I tried</h3>
+                <p>
+                    Description.
+                </p>
+
+                <h3>Why it didn't work</h3>
+                <p>
+                    Description.
+                </p>
+
+                <h3>What I learned</h3>
+                <p>
+                    Description.
+                </p>
+
+            </article>
+
+            -->
+
+
+            <!-- Bottom links -->
+            <div class="back-links">
+                <a href="others.html">← Back to Others</a>
+                <a href="index.html">← Homepage</a>
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

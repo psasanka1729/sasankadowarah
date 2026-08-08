@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Others | Sasanka Dowarah</title>
+
+    <style>
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        /* Banner */
+        .banner { width: 100%; margin: 0; padding: 0; overflow: hidden; }
+        .banner img { width: 100%; height: auto; display: block; }
+
+        /* Page */
+        .page { width: 100%; padding: 40px 5vw 80px 5vw; }
+
+        h1 {
+            text-align: center;
+            font-size: 3.8rem;
+            margin: 0 0 25px 0;
+            font-weight: bold;
+        }
+
+        /* Navigation */
+        .navbar {
+            width: 100%;
+            background-color: #d1b47b;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 11px 20px;
+            margin-bottom: 50px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: #000000;
+            font-size: 1.15rem;
+            font-weight: bold;
+        }
+
+        .navbar a:hover { text-decoration: underline; }
+        .navbar .current { text-decoration: underline; }
+
+        /* General content */
+        .content { max-width: 1500px; margin: 0 auto; }
+
+        section {
+            margin-bottom: 55px;
+            padding-bottom: 45px;
+            border-bottom: 1px solid #000000;
+        }
+
+        h2 {
+            font-size: 1.7rem;
+            margin-top: 0;
+            margin-bottom: 18px;
+            font-weight: bold;
+        }
+
+        h3 { font-size: 1.3rem; margin-top: 0; margin-bottom: 8px; }
+
+        p {
+            font-size: 1.15rem;
+            line-height: 1.6;
+            margin-top: 0;
+            margin-bottom: 18px;
+        }
+
+        .intro {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 55px;
+        }
+
+        /* Flute */
+        .music-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .music-description { padding-right: 20px; }
+
+        .recordings {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .recording {
+            border: 1px solid #c9c9c9;
+            padding: 18px 20px;
+            background-color: #fafafa;
+        }
+
+        .recording a {
+            color: #000000;
+            text-decoration: none;
+            font-size: 1.12rem;
+            font-weight: bold;
+        }
+
+        .recording a:hover { text-decoration: underline; }
+
+        .recording p {
+            margin-top: 7px;
+            margin-bottom: 0;
+            font-size: 1rem;
+        }
+
+        /* Leadership */
+        .leadership-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .leadership-item {
+            border-top: 4px solid #d1b47b;
+            padding-top: 18px;
+        }
+
+        .position { font-size: 1.25rem; font-weight: bold; margin-bottom: 5px; }
+        .organization { font-size: 1.1rem; margin-bottom: 5px; }
+        .dates { font-size: 1rem; font-style: italic; margin-bottom: 15px; }
+
+        /* Failed projects */
+        .failed-projects-box {
+            border-left: 4px solid #d1b47b;
+            padding: 5px 0 5px 22px;
+            max-width: 1000px;
+        }
+
+        .failed-projects-link {
+            display: inline-block;
+            margin-top: 5px;
+            color: #000000;
+            font-size: 1.15rem;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .failed-projects-link:hover { color: #7a5a26; }
+
+        /* Back home */
+        .back-home { margin-top: 50px; }
+
+        .back-home a {
+            color: #000000;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .back-home a:hover { text-decoration: underline; }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .music-layout { grid-template-columns: 1fr; }
+            .leadership-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .banner img { height: 180px; object-fit: cover; object-position: center; }
+            .page { padding: 30px 20px 60px 20px; }
+            h1 { font-size: 2.6rem; }
+            .navbar { flex-direction: column; gap: 12px; padding: 15px; }
+            p { font-size: 1.05rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Banner -->
+    <header class="banner">
+        <img src="assets/school_of_athens_banner.jpg"
+             alt="Architectural detail from Raphael's The School of Athens">
+    </header>
+
+    <div class="page">
+
+        <h1>Others</h1>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#research">Research interests</a>
+            <a href="index.html#publications">Publications and preprints</a>
+            <a href="index.html#contact">Contact</a>
+            <a href="others.html" class="current">Others</a>
+        </nav>
+
+        <main class="content">
+
+            <p class="intro">
+                This page collects some of my interests and experiences outside the main research sections of this website.
+            </p>
+
+            <!-- Flute -->
+            <section id="music">
+
+                <h2>Flute</h2>
+
+                <div class="music-layout">
+
+                    <div class="music-description">
+                        <p>I play the flute. Some of my flute recordings are available on YouTube.</p>
+                        <p>A selection of recordings is linked here.</p>
+                    </div>
+
+                    <div class="recordings">
+
+                        <div class="recording">
+                            <a href="https://www.youtube.com/watch?v=xaMNoHEBeKQ"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Performance at IISER Kolkata in 2019 ↗
+                            </a>
+                        </div>
+
+                        <div class="recording">
+                            <a href="https://www.youtube.com/watch?v=xRii2g8a4NU"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Performance at IISER Kolkata in 2019 ↗
+                            </a>
+                        </div>
+
+                        <div class="recording">
+                            <a href="YOUR_YOUTUBE_VIDEO_URL_3"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Bamboo flute recording 3 ↗
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Leadership -->
+            <section id="leadership">
+
+                <h2>Leadership and service</h2>
+
+                <div class="leadership-grid">
+
+                    <div class="leadership-item">
+                        <div class="position">President</div>
+                        <div class="organization">
+                            Graduate Students in Physics, The University of Texas at Dallas
+                        </div>
+                        <div class="dates">2023–2024</div>
+
+                        <p>
+                            I served as president of Graduate Students in Physics at UT Dallas,
+                            representing and contributing to the graduate physics student community.
+                        </p>
+                    </div>
+
+                    <div class="leadership-item">
+                        <div class="position">Seminar Organizer</div>
+                        <div class="organization">
+                            Quantum Information and Condensed-Matter Theory Seminar, UT Dallas
+                        </div>
+                        <div class="dates">2023–2025</div>
+
+                        <p>
+                            I helped organize the Quantum Information and Condensed-Matter Theory
+                            Seminar at UT Dallas.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Ideas that did not work -->
+            <section id="failed-projects">
+
+                <h2>Ideas that didn't work</h2>
+
+                <div class="failed-projects-box">
+
+                    <p>
+                        Not every research idea becomes a paper. I keep a record of some projects
+                        and ideas that I explored but eventually abandoned, together with what
+                        went wrong and what I learned from them.
+                    </p>
+
+                    <a class="failed-projects-link" href="failed-projects.html">
+                        Read about these projects →
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- Return home -->
+            <div class="back-home">
+                <a href="index.html">← Back to homepage</a>
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

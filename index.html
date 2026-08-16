@@ -64,7 +64,7 @@
         /* Name */
         h1 {
             text-align: center;
-            font-size: 3.8rem;
+            font-size: 4.8rem;
             margin: 0 0 20px 0;
             font-weight: bold;
         }
@@ -83,7 +83,7 @@
         .navbar a {
             text-decoration: none;
             color: #000000;
-            font-size: 1.15rem;
+            font-size: 1.35rem;
             font-weight: bold;
         }
 
@@ -100,21 +100,21 @@
         }
 
         h2 {
-            font-size: 1.5rem;
+            font-size: 2.1rem;
             margin-top: 0;
             margin-bottom: 15px;
             font-weight: bold;
         }
 
         h3 {
-            font-size: 1.25rem;
+            font-size: 1.5rem;
             margin-top: 28px;
             margin-bottom: 7px;
             font-weight: bold;
         }
 
         p {
-            font-size: 1.15rem;
+            font-size: 1.35rem;
             line-height: 1.55;
             margin-top: 0;
             margin-bottom: 17px;
@@ -123,7 +123,7 @@
 
         /* Publications */
         .publication-list {
-            font-size: 1.15rem;
+            font-size: 1.35rem;
             line-height: 1.55;
             padding-left: 25px;
         }
@@ -141,6 +141,31 @@
         .publication-list a:hover {
             color: #7a5a26;
         }
+
+        .dissertation-list {
+            font-size: 1.35rem;
+            line-height: 1.55;
+            padding-left: 25px;
+        }
+
+        .dissertation-list li {
+            margin-bottom: 18px;
+            padding-left: 6px;
+        }
+
+        .dissertation-list a {
+            color: #000000;
+            text-decoration: underline;
+        }
+
+        .dissertation-list a:hover {
+            color: #7a5a26;
+        }
+
+        .thesis-description {
+            margin-top: 8px;
+            margin-bottom: 0;
+        }        
 
         /* Tablet */
         @media (max-width: 1000px) {
@@ -349,6 +374,40 @@
                 </ol>
             </section>
 
+            <!-- Dissertations and theses -->
+            <section id="dissertations">
+                <h2>Dissertations and theses</h2>
+
+                <ol class="dissertation-list">
+
+                    <li>
+                        <strong>Ph.D. dissertation:</strong>
+                        <a href="https://drive.google.com/file/d/1WZ7NVOJ9Khh7dRrUZl0eQxq3PIF2Z5nH/view?usp=sharing"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                            <em>Quantum Matter Beyond Equilibrium: Noisy Quantum Algorithms, Coherent Matter-Wave Transport, and Spectral Universality</em>
+                        </a>,
+                        The University of Texas at Dallas, 2026.
+                    </li>
+
+                    <li>
+                        <strong>Master's thesis:</strong>
+                        <a href="https://drive.google.com/file/d/1uY-RZiH093kupRIHz8PPpKidLSZyOKHq/view?usp=sharing"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                            <em>Gyroscopic Precession and Fermi-Walker Transport</em>
+                        </a>,
+                        Indian Institute of Science Education and Research Kolkata, 2020.
+
+                        <p class="thesis-description">
+                            In this thesis, I derived the precession of a gyroscope in Schwarzschild and Kerr black-hole spacetimes.
+                            My research interests have since moved away from general relativity.
+                        </p>
+                    </li>
+
+                </ol>
+            </section>                
+
             <!-- Contact -->
             <section id="contact">
                 <h2>Contact</h2>
@@ -356,7 +415,7 @@
                 <p>
                     Contact information will be added here.
                 </p>
-            </section>
+            </section>     
 
         </main>
     </div>
